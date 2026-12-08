@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Academic Dashboard</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="bg-primary text-white py-4">
+        <div class="container">
+            <h1 class="fs-2 fw-bold text-white text-start mb-2">
+                 Student Academic Dashboard
+            </h1>
+
+            <nav class="d-flex justify-content-center flex-wrap gap-3 mt-3">
+                <a href="#dashboard" class="text-white">Dashboard</a>
+                <a href="#subjects" class="text-white">Subjects</a>
+                <a href="#schedule" class="text-white">Class Schedule</a>
+                <a href="#announcements" class="text-white">Announcements</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container my-4">
+        <section id="dashboard" class="card shadow-sm p-3 mb-4">
+            <div class="row align-items-center g-4">
+
+                <div class="col-12 col-md-4 text-center">
+                    <img src="mh.jpg"
+                         alt="Student Profile"
+                         class="img-fluid rounded-circle shadow-sm profile-image">
+                </div>
+
+                <div class="col-12 col-md-8">
+                    <h2 class="text-primary fw-bold">John Carl Asilo</h2>
+                    <p><strong>Course:</strong> BS Information Technology</p>
+                    <p><strong>Year Level:</strong> First Year</p>
+                    <p><strong>Section:</strong> BSIT-1A</p>
+                    <p><strong>Academic Year:</strong> 2026-2027</p>
+                    <p><strong>Semester:</strong> Second Semester</p>
+
+                    <button class="btn btn-primary">
+                        View Student Profile
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="dashboard-section">
+            <h2 class="text-center fw-bold mb-4">
+                Academic Summary
+            </h2>
+
+            <div class="row g-3">
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card summary-card shadow-sm text-center h-100">
+                        <div class="card-body">
+                            <h5 class="text-primary">Enrolled Subjects</h5>
+                            <p class="display-5 fw-bold">9</p>
+                            <p class="text-muted">Total Subjects</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card summary-card shadow-sm text-center h-100">
+                        <div class="card-body">
+                            <h5 class="text-success">Academic Units</h5>
+                            <p class="display-5 fw-bold">23</p>
+                            <p class="text-muted">Total Units</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card summary-card shadow-sm text-center h-100">
+                        <div class="card-body">
+                            <h5 class="text-danger">Pending Activities</h5>
+                            <p class="display-5 fw-bold">3</p>
+                            <p class="text-muted">To Be Completed</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card summary-card shadow-sm text-center h-100">
+                        <div class="card-body">
+                            <h5 class="text-success">Completed Activities</h5>
+                            <p class="display-5 fw-bold">2</p>
+                            <p class="text-muted">Finished Tasks</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="subjects" class="dashboard-section">
+            <h2 class="fw-bold mb-3">Enrolled Subjects</h2>
+
+            <div class="card shadow-sm">
+                <div class="card-body table-responsive">
+
+                    <table class="table table-striped table-hover align-middle">
+                        <thead class="table-primary">
+                            <tr>
+                                <th>Subject Code</th>
+                                <th>Description</th>
+                                <th class="text-center">Units</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr><td>CP102</td><td>Computer Programming (Intermediate)</td><td class="text-center">3</td></tr>
+                            <tr><td>DM102</td><td>Discrete Mathematics</td><td class="text-center">3</td></tr>
+                            <tr><td>GCT102</td><td>Reading and Critical Thinking Skills</td><td class="text-center">3</td></tr>
+                            <tr><td>GCW</td><td>The Contemporary World</td><td class="text-center">3</td></tr>
+                            <tr><td>GRPH</td><td>Readings in Philippine History with Philippine Constitution</td><td class="text-center">3</td></tr>
+                            <tr><td>HC102</td><td>Human Computer Interaction</td><td class="text-center">3</td></tr>
+                            <tr><td>NSPT102</td><td>CWTS/ROTC</td><td class="text-center">3</td></tr>
+                            <tr><td>PATHFIT 2</td><td>Exercise-Based Fitness Activities</td><td class="text-center">2</td></tr>
+                            <tr><td>VAL102</td><td>Christian Beliefs</td><td class="text-center">0</td></tr>
+                        </tbody>
+
+                        <tfoot class="table-light fw-bold">
+                            <tr>
+                                <td colspan="2">TOTAL ACADEMIC UNITS</td>
+                                <td class="text-center">23</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="schedule" class="dashboard-section">
+            <h2 class="fw-bold mb-3">Weekly Class Schedule</h2>
+
+            <div class="card shadow-sm">
+                <div class="card-body table-responsive">
+
+                    <table class="table table-bordered table-hover">
+                        <thead class="table-primary">
+                            <tr>
+                                <th>Subject</th>
+                                <th>Day</th>
+                                <th>Time</th>
+                                <th>Room</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr><td>CP102</td><td>TTHF</td><td>9:00 AM - 10:30 AM</td><td>Not indicated</td></tr>
+                            <tr><td>DM102</td><td>TTH</td><td>7:00 PM - 8:30 PM</td><td>Not indicated</td></tr>
+                            <tr><td>GCT102</td><td>MW</td><td>5:30 PM - 7:00 PM</td><td>Not indicated</td></tr>
+                            <tr><td>GCW</td><td>TTH</td><td>10:30 AM - 12:00 PM</td><td>Not indicated</td></tr>
+                            <tr><td>GRPH</td><td>TTH</td><td>9:00 AM - 10:30 AM</td><td>Not indicated</td></tr>
+                            <tr><td>HC102</td><td>MW</td><td>4:00 PM - 5:30 PM</td><td>Not indicated</td></tr>
+                            <tr><td>NSPT102</td><td>SUNDAY</td><td>7:00 AM - 12:00 PM</td><td>Not indicated</td></tr>
+                            <tr><td>PATHFIT 2</td><td>Friday</td><td>10:30 AM - 12:00 PM</td><td>Gym</td></tr>
+                            <tr><td>VAL102</td><td>Monday</td><td>9:00 AM - 10:30 AM</td><td>Not indicated</td></tr>
+                        </tbody>
+                    </table>
+
+                    <p class="text-muted small">
+                        Schedule based on the provided registration document.
+                        Please verify overlapping times with your official timetable.
+                    </p>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="announcements" class="dashboard-section">
+            <h2 class="fw-bold mb-3">Announcements</h2>
+
+            <div class="row g-3">
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card border-primary h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="text-primary">Programming II Activity</h5>
+                            <p>Complete your Bootstrap Student Academic Dashboard and submit your GitHub repository link.</p>
+                            <span class="badge bg-primary">Academic</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card border-success h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="text-success">Class Reminder</h5>
+                            <p>Always check your class schedule and prepare your learning materials before class.</p>
+                            <span class="badge bg-success">Reminder</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card border-warning h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="text-danger">Assignment Reminder</h5>
+                            <p>Review your enrolled subjects and complete your assigned activities on time.</p>
+                            <span class="badge bg-warning text-dark">Important</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="dashboard-section">
+            <h2 class="fw-bold mb-3">Academic Task Reminders</h2>
+
+            <div class="card shadow-sm">
+                <div class="card-body">
+
+                    <div class="d-flex flex-column flex-md-row justify-content-between gap-2 border-bottom py-3">
+                        <div>
+                            <h5 class="fs-6 fw-bold">Bootstrap Dashboard Activity</h5>
+                            <p class="text-muted mb-0">Complete the responsive dashboard.</p>
+                        </div>
+                        <span class="badge bg-danger">Pending</span>
+                    </div>
+
+                    <div class="d-flex flex-column flex-md-row justify-content-between gap-2 border-bottom py-3">
+                        <div>
+                            <h5 class="fs-6 fw-bold">Programming Practice</h5>
+                            <p class="text-muted mb-0">Practice HTML and CSS coding.</p>
+                        </div>
+                        <span class="badge bg-danger">Pending</span>
+                    </div>
+
+                    <div class="d-flex flex-column flex-md-row justify-content-between gap-2 border-bottom py-3">
+                        <div>
+                            <h5 class="fs-6 fw-bold">Subject Review</h5>
+                            <p class="text-muted mb-0">Review your enrolled subjects.</p>
+                        </div>
+                        <span class="badge bg-danger">Pending</span>
+                    </div>
+
+                    <div class="d-flex flex-column flex-md-row justify-content-between gap-2 border-bottom py-3">
+                        <div>
+                            <h5 class="fs-6 fw-bold">HTML Fundamentals</h5>
+                            <p class="text-muted mb-0">Review basic HTML tags.</p>
+                        </div>
+                        <span class="badge bg-success">Completed</span>
+                    </div>
+
+                    <div class="d-flex flex-column flex-md-row justify-content-between gap-2 py-3">
+                        <div>
+                            <h5 class="fs-6 fw-bold">CSS Fundamentals</h5>
+                            <p class="text-muted mb-0">Review CSS selectors and styling.</p>
+                        </div>
+                        <span class="badge bg-success">Completed</span>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="text-center dashboard-section">
+            <button class="btn btn-primary me-2 mb-2" onclick="window.print()">
+                Print Dashboard
+            </button>
+
+            <a href="#dashboard" class="btn btn-outline-primary mb-2">
+                Back to Top
+            </a>
+        </section>
+
+    </main>
+
+    
+<footer class="bg-dark text-white text-center py-4 mt-5">
+    <div class="container">
+
+        <p class="fw-bold fs-5 mb-2">
+            Programming II
+        </p>
+
+        <p class="mb-2">
+            Academic Year 2026-2027
+        </p>
+
+        <p class="text-white fw-bold mb-0">
+            Developed by: JOHNCARLASILO
+        </p>
+
+    </div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
